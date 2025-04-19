@@ -4,7 +4,7 @@
 **Why Choose SEOHostKing?**
 **With over a decade of experience in SEO and digital marketing, SEOHostKing has successfully completed over 40,000 projects, delivering measurable results for clients across a wide range of industries. Our team specializes in long-term SEO strategies that focus on white-hat practices to help you build a sustainable online presence, rather than relying on short-term gains.**
 
-**Over 40,000 Projects Completed** Freelance services | Buy Backlinks & Social Media [Marketing services](https://www.seohostking.com/marketplace/shop/)
+**Over 40,000 Projects Completed** Freelance services | Buy Backlinks & Social Media [Marketing services](https://www.seohostking.com/marketplace/)
 Marketing services
 
 **Expert Team with 10+ Years of Experience**
